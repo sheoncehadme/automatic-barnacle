@@ -1,0 +1,16 @@
+# Python-specific ignores
+__pycache__/
+*.pyc
+.env/
+.venv/
+env/
+venv/
+pip-log.txt
+pip-freeze.txt
+
+# VS Code-specific ignores
+.vscode/
+
+# OS-specific ignores (macOS/Windows)
+.DS_Store
+Thumbs.db

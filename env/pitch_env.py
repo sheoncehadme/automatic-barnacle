@@ -14,21 +14,6 @@ from .utils import (
 class PitchEnv(gym.Env):
     metadata = {"render_modes": ["human"]}
 
-    def potential(self, state):
-        # Assume state includes:
-        # - current trick cards
-        # - who led
-        # - cards played so far in trick
-        # - your remaining hand strength
-        
-        if state.current_trick_has_ended():
-            winner_team = state.trick_winner_team()
-            if winner_team == my_team:
-                return +1.0   # small positive for winning a trick
-            else:
-                return -0.8   # small negative for opponent winning
-        return 0.0
-
     def __init__(self, render_mode=None):
         super().__init__()
         self.num_players = 4
